@@ -1,6 +1,6 @@
-def Saludo(nombre: str) -> str:
-    return f"Hola, {nombre}! Bienvenido a Git."
+def Saludo(nombres: str) -> str:
+    return f"Hola, {nombres}! Bienvenido a Git."
 
 if __name__ == "__main__":
-    nombre = input("¿Tu nombre? ")
-    print(Saludo(nombre))
+    nombres = input("¿Tu nombre? ")
+    print(Saludo(nombres))
